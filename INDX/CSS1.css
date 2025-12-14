@@ -1,0 +1,352 @@
+/* --- ESTÉTICA DREAMCORE / SURREAL --- */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Manrope:wght@300;400;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #d6c7ff, #ffd6f4, #c1f0ff);
+    background-size: 300% 300%;
+    animation: dreamyBG 15s ease infinite;
+    color: #2a1a40;
+}
+
+/* Fondo animado */
+@keyframes dreamyBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+header {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    color: #ffffff;
+    text-shadow: 0 0 8px #f8baff, 0 0 12px #c6a3ff;
+    padding: 40px;
+    text-align: center;
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+    padding: 12px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+    text-shadow: 0 0 6px #ffeaff;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.35);
+    color: #ff5cd1;
+    box-shadow: 0 0 12px #ffeaff;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.2rem;
+    color: #ffffff;
+    text-shadow: 0 0 10px #f7c1ff, 0 0 14px #c3a4ff;
+}
+
+/* Tarjetas Dreamcore */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    box-shadow: 0 0 15px #ffd4ff;
+}
+
+
+
+.card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 0 22px rgba(255,255,255,0.6), 0 0 35px #ffd5ff;
+}
+
+/* Canciones */
+.albums {
+    list-style: none;
+    font-size: 1.3rem;
+    padding: 0;
+    color: #fff;
+    text-shadow: 0 0 8px #ffd0ff;
+}
+
+.song-list li {
+    margin: 12px 0;
+}
+
+/* Plataformas */
+.platforms {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.platform {
+    display: inline-block;
+    padding: 12px 22px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+    color: #b6e2e4;
+    text-decoration: none;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 0 12px rgba(255,255,255,0.35);
+}
+
+.platform:hover {
+    background: rgba(255, 255, 255, 0.4);
+    color: #ff64dd;
+    box-shadow: 0 0 20px #ffc6ff;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.25);
+    color: #424141;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    text-shadow: 0 0 10px #ffd6ff;
+}
+
+/* CONTENEDOR DEL ÁLBUM */
+.album-block {
+    width: 260px;
+    text-align: center;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: transform 0.4s ease;
+}
+
+.album-block:hover {
+    transform: scale(1.03);
+}
+
+/* IMAGEN DEL ÁLBUM */
+.album-cover {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    transition: box-shadow 0.4s ease;
+}
+
+.album-block:hover .album-cover {
+    box-shadow: 0 0 35px #ffd0ff, 0 0 65px #caaaff;
+}
+
+/* LISTA DE CANCIONES OCULTA */
+.tracklist {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    margin-top: 10px;
+    padding: 0 20px;
+
+    /* ANIMACIÓN DE APARICIÓN */
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: 
+        max-height 0.6s ease,
+        opacity 0.4s ease;
+}
+
+/* APARECE AL PASAR EL MOUSE */
+.album-block:hover .tracklist {
+    padding: 20px;
+    opacity: 1;
+    max-height: 500px; /* suficiente para cualquier lista, se ajusta por overflow */
+}
+
+/* TÍTULO DEL ÁLBUM */
+.tracklist h2 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #585658;
+}
+
+.tracklist h3 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #0b861b;
+}
+
+.tracklist h4 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #0a043a;
+}
+
+.tracklist h5 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #e6208d;
+}
+
+.tracklist h6 {
+    margin: 0;
+    color: #fff;
+    text-shadow: 0 0 10px #c9e720;
+}
+/* LISTA DE CANCIONES */
+.tracklist ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.tracklist ul li {
+    margin: 8px 0;
+    font-size: 1rem;
+    color: white;
+    text-shadow: 0 0 6px #ffe6ff;
+}
+
+.album-container {
+    display: flex;
+    justify-content: center;   /* centra horizontalmente */
+    gap: 40px;                 /* espacio entre álbumes */
+    flex-wrap: wrap;           /* permite que bajen si no caben */
+    margin-top: 40px;
+}
+
+.stars {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 1;
+}
+
+/* Generamos muchas estrellas usando sombras */
+.stars::before {
+    content: "✦";
+    position: absolute;
+    font-size: 22px;
+    color: rgba(255, 255, 255, 0.9);
+    text-shadow: 0 0 12px #ffd7ff;
+    animation: starFloat1 10s infinite linear;
+    left: 10%;
+    top: 70%;
+}
+
+.stars::after {
+    content: "✧";
+    position: absolute;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    text-shadow: 0 0 12px #ffffff;
+    animation: starFloat2 14s infinite linear;
+    left: 70%;
+    top: 80%;
+}
+
+/* Estrellitas adicionales creadas dinámicamente */
+.stars span {
+    position: absolute;
+    font-size: 16px;
+    color: rgba(255,255,255,0.8);
+    text-shadow: 0 0 8px #ffdfff;
+    animation: starBlink 2.5s infinite ease-in-out;
+}
+
+/* Creamos 20 estrellitas más */
+
+/* Generación automática de múltiples estrellas */
+.stars {
+    --star-count: 20;
+}
+
+.stars span {
+    animation: starFloatRandom 12s infinite ease-in-out;
+}
+
+/* Posiciones aleatorias */
+.stars span:nth-child(1) { top: 10%; left: 20%; animation-delay: 0s; }
+.stars span:nth-child(2) { top: 30%; left: 80%; animation-delay: 1s; }
+.stars span:nth-child(3) { top: 60%; left: 50%; animation-delay: 2s; }
+.stars span:nth-child(4) { top: 15%; left: 60%; animation-delay: .5s; }
+.stars span:nth-child(5) { top: 70%; left: 30%; animation-delay: 1.5s; }
+.stars span:nth-child(6) { top: 40%; left: 10%; animation-delay: 2.5s; }
+.stars span:nth-child(7) { top: 80%; left: 70%; animation-delay: .2s; }
+.stars span:nth-child(8) { top: 25%; left: 40%; animation-delay: 3s; }
+.stars span:nth-child(9)  { top: 73%; left: 85%; animation-delay: .8s; }
+.stars span:nth-child(10) { top: 50%; left: 90%; animation-delay: 2.8s; }
+.stars span:nth-child(11) { top: 5%; left: 50%; animation-delay: 1.3s; }
+.stars span:nth-child(12) { top: 88%; left: 40%; animation-delay: 3.3s; }
+.stars span:nth-child(13) { top: 45%; left: 65%; animation-delay: .9s; }
+.stars span:nth-child(14) { top: 22%; left: 5%; animation-delay: 2.3s; }
+.stars span:nth-child(15) { top: 94%; left: 20%; animation-delay: .6s; }
+.stars span:nth-child(16) { top: 33%; left: 90%; animation-delay: 2.6s; }
+.stars span:nth-child(17) { top: 68%; left: 15%; animation-delay: 1.7s; }
+.stars span:nth-child(18) { top: 12%; left: 75%; animation-delay: 3.1s; }
+.stars span:nth-child(19) { top: 57%; left: 33%; animation-delay: 1.1s; }
+.stars span:nth-child(20) { top: 82%; left: 55%; animation-delay: 2.1s; }
+
+/* Animación flotante */
+@keyframes starFloat1 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-30px) translateX(10px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+@keyframes starFloat2 {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-40px) translateX(-15px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+/* Flotación aleatoria */
+@keyframes starFloatRandom {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(-20px) translateX(10px); opacity: 0.6; }
+    100% { transform: translateY(0) translateX(0); opacity: 1; }
+}
+
+/* Efecto de brillo */
+@keyframes starBlink {
+    0% { opacity: 0.3; }
+    50% { opacity: 1; }
+    100% { opacity: 0.3; }
+}
